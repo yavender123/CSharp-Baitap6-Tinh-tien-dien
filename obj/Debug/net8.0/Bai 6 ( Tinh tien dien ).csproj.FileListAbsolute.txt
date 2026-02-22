@@ -1,0 +1,14 @@
+D:\Code Visual Studio Code\Bai 6 ( Tinh tien dien )\bin\Debug\net8.0\Bai 6 ( Tinh tien dien ).exe
+D:\Code Visual Studio Code\Bai 6 ( Tinh tien dien )\bin\Debug\net8.0\Bai 6 ( Tinh tien dien ).deps.json
+D:\Code Visual Studio Code\Bai 6 ( Tinh tien dien )\bin\Debug\net8.0\Bai 6 ( Tinh tien dien ).runtimeconfig.json
+D:\Code Visual Studio Code\Bai 6 ( Tinh tien dien )\bin\Debug\net8.0\Bai 6 ( Tinh tien dien ).dll
+D:\Code Visual Studio Code\Bai 6 ( Tinh tien dien )\bin\Debug\net8.0\Bai 6 ( Tinh tien dien ).pdb
+D:\Code Visual Studio Code\Bai 6 ( Tinh tien dien )\obj\Debug\net8.0\Bai 6 ( Tinh tien dien ).GeneratedMSBuildEditorConfig.editorconfig
+D:\Code Visual Studio Code\Bai 6 ( Tinh tien dien )\obj\Debug\net8.0\Bai 6 ( Tinh tien dien ).AssemblyInfoInputs.cache
+D:\Code Visual Studio Code\Bai 6 ( Tinh tien dien )\obj\Debug\net8.0\Bai 6 ( Tinh tien dien ).AssemblyInfo.cs
+D:\Code Visual Studio Code\Bai 6 ( Tinh tien dien )\obj\Debug\net8.0\Bai 6 ( Tinh tien dien ).csproj.CoreCompileInputs.cache
+D:\Code Visual Studio Code\Bai 6 ( Tinh tien dien )\obj\Debug\net8.0\Bai 6 ( Tinh tien dien ).dll
+D:\Code Visual Studio Code\Bai 6 ( Tinh tien dien )\obj\Debug\net8.0\refint\Bai 6 ( Tinh tien dien ).dll
+D:\Code Visual Studio Code\Bai 6 ( Tinh tien dien )\obj\Debug\net8.0\Bai 6 ( Tinh tien dien ).pdb
+D:\Code Visual Studio Code\Bai 6 ( Tinh tien dien )\obj\Debug\net8.0\Bai 6 ( Tinh tien dien ).genruntimeconfig.cache
+D:\Code Visual Studio Code\Bai 6 ( Tinh tien dien )\obj\Debug\net8.0\ref\Bai 6 ( Tinh tien dien ).dll
